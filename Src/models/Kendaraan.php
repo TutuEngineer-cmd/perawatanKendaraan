@@ -69,4 +69,27 @@ abstract class Kendaraan
         $this->daftarKomponen[$indexKomponen]->perbaruiTanggalGanti($tanggalBaru);
         return true;
     }
+    public function hitungEstimasiBiayaMendesak(): int
+    {
+        $total = 0;
+        foreach ($this->daftarKomponen as $komponen) {
+            $status = $komponen->cekStatusKelayakan();
+            if (str_starts_with($status, 'Wajib Ganti') || str_starts_with($status, 'Mendekati Tenggat')) {
+                $total += $komponen->getEstimasiBiaya();
+            }
+        }
+        return $total;
+    }
+
+    public function hitungJumlahPerluPerhatian(): int
+    {
+        $jumlah = 0;
+        foreach ($this->daftarKomponen as $komponen) {
+            $status = $komponen->cekStatusKelayakan();
+            if (str_starts_with($status, 'Wajib Ganti') || str_starts_with($status, 'Mendekati Tenggat')) {
+                $jumlah++;
+            }
+        }
+        return $jumlah;
+    }
 }
