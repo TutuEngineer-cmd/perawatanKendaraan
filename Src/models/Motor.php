@@ -26,4 +26,10 @@ class Motor extends Kendaraan
     {
         return $this->jenisTransmisi;
     }
+    public function toArray(): array
+    {
+        $data = parent::toArray();
+        $data['jenisTransmisi'] = $this->jenisTransmisi;
+        return $data;
+    }
 }

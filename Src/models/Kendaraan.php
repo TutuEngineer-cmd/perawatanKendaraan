@@ -60,4 +60,13 @@ abstract class Kendaraan
             'daftarKomponen' => $komponenArray,
         ];
     }
+    public function perbaruiKomponen(int $indexKomponen, string $tanggalBaru): bool
+    {
+        if (!isset($this->daftarKomponen[$indexKomponen])) {
+            return false;
+        }
+
+        $this->daftarKomponen[$indexKomponen]->perbaruiTanggalGanti($tanggalBaru);
+        return true;
+    }
 }

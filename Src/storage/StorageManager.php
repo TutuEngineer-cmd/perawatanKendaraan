@@ -48,4 +48,27 @@ class StorageManager
             );
         }
     }
+    public function perbaruiTanggalKomponen(string $idKendaraan, int $indexKomponen, string $tanggalBaru): bool
+    {
+        $semuaData = $this->ambilSemuaData();
+        if (!isset($semuaData[$idKendaraan]['daftarKomponen'][$indexKomponen])) {
+            return false;
+        }
+
+        $komponenData = $semuaData[$idKendaraan]['daftarKomponen'][$indexKomponen];
+        $komponenObj = new KomponenPerawatan(
+            (string) $komponenData['namaKomponen'],
+            (int) $komponenData['intervalBulan'],
+            $tanggalBaru,
+            (int) $komponenData['estimasiBiaya']
+        );
+
+        $semuaData[$idKendaraan]['daftarKomponen'][$indexKomponen] = $komponenObj->toArray();
+
+        file_put_contents(
+            $this->filePath,
+            json_encode($semuaData, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
+        );
+        return true;
+    }
 }

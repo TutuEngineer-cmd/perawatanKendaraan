@@ -26,4 +26,10 @@ class Mobil extends Kendaraan
     {
         return $this->kapasitasMesin;
     }
+    public function toArray(): array
+    {
+        $data = parent::toArray();
+        $data['kapasitasMesin'] = $this->kapasitasMesin;
+        return $data;
+    }
 }
