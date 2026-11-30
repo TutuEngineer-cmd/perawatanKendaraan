@@ -71,4 +71,29 @@ class StorageManager
         );
         return true;
     }
+    public function tambahKomponenKeData(string $idKendaraan, KomponenPerawatan $komponen): bool
+    {
+        $semuaData = $this->ambilSemuaData();
+        if (!isset($semuaData[$idKendaraan])) {
+            return false;
+        }
+
+        if (!isset($semuaData[$idKendaraan]['daftarKomponen']) || !is_array($semuaData[$idKendaraan]['daftarKomponen'])) {
+            $semuaData[$idKendaraan]['daftarKomponen'] = [];
+        }
+
+        $semuaData[$idKendaraan]['daftarKomponen'][] = $komponen->toArray();
+
+        $totalBaru = 0;
+        foreach ($semuaData[$idKendaraan]['daftarKomponen'] as $itemKomponen) {
+            $totalBaru += (int) ($itemKomponen['estimasiBiaya'] ?? 0);
+        }
+        $semuaData[$idKendaraan]['totalEstimasiBiaya'] = $totalBaru;
+
+        file_put_contents(
+            $this->filePath,
+            json_encode($semuaData, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
+        );
+        return true;
+    }
 }
