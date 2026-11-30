@@ -96,4 +96,26 @@ class StorageManager
         );
         return true;
     }
+    public function hapusKomponenDariData(string $idKendaraan, int $indexKomponen): bool
+    {
+        $semuaData = $this->ambilSemuaData();
+        if (!isset($semuaData[$idKendaraan]['daftarKomponen'][$indexKomponen])) {
+            return false;
+        }
+
+        unset($semuaData[$idKendaraan]['daftarKomponen'][$indexKomponen]);
+        $semuaData[$idKendaraan]['daftarKomponen'] = array_values($semuaData[$idKendaraan]['daftarKomponen']);
+
+        $totalBaru = 0;
+        foreach ($semuaData[$idKendaraan]['daftarKomponen'] as $itemKomponen) {
+            $totalBaru += (int) ($itemKomponen['estimasiBiaya'] ?? 0);
+        }
+        $semuaData[$idKendaraan]['totalEstimasiBiaya'] = $totalBaru;
+
+        file_put_contents(
+            $this->filePath,
+            json_encode($semuaData, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
+        );
+        return true;
+    }
 }

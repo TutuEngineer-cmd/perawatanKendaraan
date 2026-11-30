@@ -1,11 +1,11 @@
 {
-    "knd_6b0d89d5d3413": {
-        "id": "knd_6b0d89d5d3413",
+    "knd_6b0d8adae26c6": {
+        "id": "knd_6b0d8adae26c6",
         "jenis": "Motor",
         "merk": "Honda",
         "tipe": "Vario 160",
         "tahun": 2024,
-        "totalEstimasiBiaya": 180000,
+        "totalEstimasiBiaya": 265000,
         "daftarKomponen": [
             {
                 "namaKomponen": "Oli Mesin",
@@ -38,25 +38,33 @@
                 "estimasiBiaya": 35000,
                 "tenggatBerikutnya": "2027-10-15",
                 "status": "Aman (318 hari lagi)"
+            },
+            {
+                "namaKomponen": "kampas rem",
+                "intervalBulan": 6,
+                "tanggalGantiTerakhir": "2026-12-12",
+                "estimasiBiaya": 85000,
+                "tenggatBerikutnya": "2027-06-12",
+                "status": "Aman (193 hari lagi)"
             }
         ],
         "jenisTransmisi": "Matic"
     },
-    "knd_6b0d89d5d3aa4": {
-        "id": "knd_6b0d89d5d3aa4",
+    "knd_6b0d8adae32f7": {
+        "id": "knd_6b0d8adae32f7",
         "jenis": "Mobil",
         "merk": "Toyota",
         "tipe": "Avanza",
         "tahun": 2023,
-        "totalEstimasiBiaya": 680000,
+        "totalEstimasiBiaya": 780000,
         "daftarKomponen": [
             {
                 "namaKomponen": "Oli Mesin (4 Liter)",
                 "intervalBulan": 3,
-                "tanggalGantiTerakhir": "2026-09-01",
+                "tanggalGantiTerakhir": "2026-11-30",
                 "estimasiBiaya": 380000,
-                "tenggatBerikutnya": "2026-12-01",
-                "status": "Mendekati Tenggat (0 hari lagi)"
+                "tenggatBerikutnya": "2027-03-02",
+                "status": "Aman (91 hari lagi)"
             },
             {
                 "namaKomponen": "Filter Oli",
@@ -81,8 +89,83 @@
                 "estimasiBiaya": 95000,
                 "tenggatBerikutnya": "2027-09-01",
                 "status": "Aman (274 hari lagi)"
+            },
+            {
+                "namaKomponen": "kampas rem",
+                "intervalBulan": 12,
+                "tanggalGantiTerakhir": "2026-11-30",
+                "estimasiBiaya": 100000,
+                "tenggatBerikutnya": "2027-11-30",
+                "status": "Aman (364 hari lagi)"
             }
         ],
         "kapasitasMesin": "1500cc"
+    },
+    "knd_6b0d8b0d341b9": {
+        "id": "knd_6b0d8b0d341b9",
+        "jenis": "Motor",
+        "merk": "Yamaha",
+        "tipe": "nmax",
+        "tahun": 2024,
+        "totalEstimasiBiaya": 430000,
+        "daftarKomponen": [
+            {
+                "namaKomponen": "Oli Mesin",
+                "intervalBulan": 1,
+                "tanggalGantiTerakhir": "2026-11-10",
+                "estimasiBiaya": 65000,
+                "tenggatBerikutnya": "2026-12-10",
+                "status": "Aman (9 hari lagi)"
+            },
+            {
+                "namaKomponen": "Oli Gardan",
+                "intervalBulan": 3,
+                "tanggalGantiTerakhir": "2026-11-10",
+                "estimasiBiaya": 25000,
+                "tenggatBerikutnya": "2027-02-10",
+                "status": "Aman (71 hari lagi)"
+            },
+            {
+                "namaKomponen": "Filter Udara",
+                "intervalBulan": 12,
+                "tanggalGantiTerakhir": "2026-11-10",
+                "estimasiBiaya": 55000,
+                "tenggatBerikutnya": "2027-11-10",
+                "status": "Aman (344 hari lagi)"
+            },
+            {
+                "namaKomponen": "Minyak Rem",
+                "intervalBulan": 12,
+                "tanggalGantiTerakhir": "2026-11-10",
+                "estimasiBiaya": 35000,
+                "tenggatBerikutnya": "2027-11-10",
+                "status": "Aman (344 hari lagi)"
+            },
+            {
+                "namaKomponen": "kampas rem",
+                "intervalBulan": 1,
+                "tanggalGantiTerakhir": "2026-11-30",
+                "estimasiBiaya": 100000,
+                "tenggatBerikutnya": "2026-12-30",
+                "status": "Aman (29 hari lagi)"
+            },
+            {
+                "namaKomponen": "kampas rem",
+                "intervalBulan": 5,
+                "tanggalGantiTerakhir": "2026-11-16",
+                "estimasiBiaya": 100000,
+                "tenggatBerikutnya": "2027-04-16",
+                "status": "Aman (136 hari lagi)"
+            },
+            {
+                "namaKomponen": "oli",
+                "intervalBulan": 1,
+                "tanggalGantiTerakhir": "2026-11-30",
+                "estimasiBiaya": 50000,
+                "tenggatBerikutnya": "2026-12-30",
+                "status": "Aman (29 hari lagi)"
+            }
+        ],
+        "jenisTransmisi": "matic\/1500cc"
     }
 }
